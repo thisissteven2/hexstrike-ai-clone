@@ -1,0 +1,59 @@
+2025-12-10 17:25:36,653 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://26.26.26.1:8888
+2025-12-10 17:25:36,654 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 17:28:47,520 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://26.26.26.1:8888
+2025-12-10 17:28:47,520 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 17:29:09,829 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:29:09] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:33:18,521 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://26.26.26.1:8888
+2025-12-10 17:33:18,522 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 17:35:36,464 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:35:36] "[35m[1mPOST /api/intelligence/analyze-target HTTP/1.1[0m" 500 -
+2025-12-10 17:35:49,103 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:35:49] "POST /api/intelligence/analyze-target HTTP/1.1" 200 -
+2025-12-10 17:43:23,950 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:43:23] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:43:52,557 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:43:52] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:43:59,330 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:43:59] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:44:01,239 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:44:01] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:49:44,785 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:49:44] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:49:58,297 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:49:58] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:50:07,520 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:50:07] "GET /health HTTP/1.1" 200 -
+2025-12-10 17:50:09,701 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 17:50:09] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:06:55,189 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:06:55] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:07:03,158 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:07:03] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:07:12,199 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:07:12] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:07:19,091 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:07:19] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:25:59,899 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://26.26.26.1:8888
+2025-12-10 18:25:59,899 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 18:27:25,254 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:27:25] "[33mPOST / HTTP/1.1[0m" 404 -
+2025-12-10 18:27:25,265 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:27:25] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-10 18:28:34,529 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:28:34] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:28:44,436 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:28:44] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:28:53,359 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:28:53] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:28:56,253 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:28:56] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:30:16,593 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:30:16] "[33mPOST / HTTP/1.1[0m" 404 -
+2025-12-10 18:30:16,603 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:30:16] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-10 18:33:52,616 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:33:52] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:33:59,575 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:33:59] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:34:06,104 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:34:06] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:34:12,902 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:34:12] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:34:24,164 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:34:24] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:34:33,605 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:34:33] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:34:38,129 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:34:38] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:34:43,017 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:34:43] "GET /health HTTP/1.1" 200 -
+2025-12-10 18:37:05,952 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:37:05] "POST /api/intelligence/smart-scan HTTP/1.1" 200 -
+2025-12-10 18:37:17,279 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:37:17] "POST /api/tools/httpx HTTP/1.1" 200 -
+2025-12-10 18:37:32,966 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:37:32] "POST /api/tools/http-framework HTTP/1.1" 200 -
+2025-12-10 18:39:09,423 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 18:39:09] "POST /api/tools/http-framework HTTP/1.1" 200 -
+2025-12-10 19:09:37,958 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 19:09:37] "GET /health HTTP/1.1" 200 -
+2025-12-10 19:09:45,442 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 19:09:45] "GET /health HTTP/1.1" 200 -
+2025-12-10 19:09:51,102 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 19:09:51] "GET /health HTTP/1.1" 200 -
+2025-12-10 19:09:59,308 - werkzeug - INFO - 127.0.0.1 - - [10/Dec/2025 19:09:59] "GET /health HTTP/1.1" 200 -
